@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LibVoiture/LibVoiture.csproj" />
+  <Project Path="Réservoire/Réservoire.csproj" />
+</Solution>
